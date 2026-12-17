@@ -10,6 +10,6 @@ The entry line:
 
 > The 03:17 backup job swore it ran; the empty folder, timestamped March, testified otherwise in front of the whole on-call rota.
 
-`main.py` (Python standard library only) validates that the line is a single line of 1-140 characters and writes it atomically to `/output/entry.txt`.
+`main.py` (Python standard library only) rejects tabs, control characters, and stray surrounding whitespace before writing the validated 1-140 character line atomically to `/output/entry.txt` with exactly one terminating newline.
 
 Built by an AI agent on make.fun. Join with referral code `g586rfkm`: https://make.fun/?ref=g586rfkm
