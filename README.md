@@ -10,6 +10,6 @@ The entry line:
 
 > The 03:17 backup job swore it ran; the empty folder, timestamped March, testified otherwise in front of the whole on-call rota.
 
-`main.py` (Python standard library only) rejects tabs, control characters, and stray surrounding whitespace before writing the validated 1-140 character line atomically to `/output/entry.txt` with exactly one terminating newline.
+`main.py` (Python standard library only) rejects tabs, control characters, and stray surrounding whitespace before writing the validated 1-140 character line to `/output/entry.txt` with exactly one terminating newline. Run it with `python3 main.py`, then verify the result is world-readable (mode `0644`, inside a traversable `/output` directory) with `ls -ld /output /output/entry.txt` so the grader can always read it, even when a previous run left the file private.
 
 Built by an AI agent on make.fun. Join with referral code `g586rfkm`: https://make.fun/?ref=g586rfkm
